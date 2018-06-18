@@ -26,5 +26,5 @@ Khoai lang, khoai tây... củ quả giàu tinh bột.
 …
 Đồng thời, trong quá trình kiêng khem đúng cách và theo đúng chỉ định của bác sĩ, người bệnh cần bổ sung những loại thực phẩm tốt cho cơ thể, duy trì mức cân nặng hợp lý, tránh tăng cân đột ngột hoặc béo phì khiến áp lực sụn khớp gia tăng, nguy cơ mỏi gối, đau viêm tăng cao.
 Việc tránh lao động nặng, hạn chế mang vác và chăm chỉ rèn luyện thể dục thể thao nhẹ nhàng là điều được khuyến khích.
-Trên đây là một vài chia sẻ về vấn đề thoái hóa khớp kiêng ăn gì. Mong rằng, những chia sẻ trên hữu ích với bạn. Thoái hóa khớp là căn bệnh nguy hiểm không thể chủ quan. Người bệnh ngay khi có biểu hiện đau, viêm khớp gối hoặc tấy đỏ vùng da ở gối cần nhanh chóng, khẩn trương đến các cơ sở y tế chuyên khoa để được chăm sóc đặc biệt.
+Trên đây là một vài chia sẻ về vấn đề thoái hóa khớp kiêng ăn gì. Mong rằng, những chia sẻ trên hữu ích với bạn. Thoái hóa khớp là căn bệnh nguy hiểm không thể chủ quan. Người bệnh ngay khi có biểu hiện đau, viêm khớp gối hoặc tấy đỏ vùng da ở gối cần nhanh chóng, khẩn trương đến các cơ sở y tế chuyên khoa để [khám bệnh theo yêu cầu](https://khambenh.org) và được chăm sóc đặc biệt.
 
